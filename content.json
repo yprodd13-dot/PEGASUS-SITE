@@ -6,8 +6,8 @@
   "tagline": "Drum kits, loops and presets for producers who want their beats to sound expensive.",
   "mode": "ice",
   "colors": {
-   "pink": "#ff3fa6",
-   "blue": "#2f6bff",
+   "pink": "#ffa3d4",
+   "blue": "#bed0fe",
    "bg": "",
    "ink": ""
   },
@@ -102,7 +102,7 @@
      "t": "split",
      "title": "Made to sound finished",
      "body": "All sound designed from scratch and processed heavily by our producers.",
-     "img": "",
+     "img": "assets/uploads/142f92b9df5426483f35.webp",
      "flip": false,
      "buttons": [
       {
