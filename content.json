@@ -1,0 +1,258 @@
+{
+ "v": 1,
+ "site": {
+  "name": "PEGASUS",
+  "logo": "",
+  "tagline": "Drum kits, loops and presets for producers who want their beats to sound expensive.",
+  "mode": "ice",
+  "colors": {
+   "pink": "#ff3fa6",
+   "blue": "#2f6bff",
+   "bg": "",
+   "ink": ""
+  },
+  "fonts": {
+   "display": "Orbitron",
+   "body": "Manrope",
+   "accent": "Instrument Serif"
+  },
+  "radius": 25,
+  "cursor": true,
+  "trail": true,
+  "motion": "full",
+  "grain": true,
+  "intro": true,
+  "currency": "$",
+  "announce": {
+   "on": false,
+   "text": "50% off every paid kit this week · discount already applied",
+   "link": "#shop",
+   "speed": 26
+  },
+  "cta": {
+   "label": "Shop kits",
+   "link": "#shop"
+  },
+  "seo": "PEGASUS — drum kits, loops and presets."
+ },
+ "cats": [
+  "Drum kits",
+  "Loops",
+  "Presets",
+  "Free Kits"
+ ],
+ "nav": [
+  {
+   "label": "Home",
+   "link": "#"
+  },
+  {
+   "label": "Kits",
+   "link": "#shop"
+  },
+  {
+   "label": "Freebies",
+   "link": "#page-freebies"
+  },
+  {
+   "label": "FAQ",
+   "link": "#page-faq"
+  }
+ ],
+ "kits": [],
+ "pages": [
+  {
+   "id": "p1",
+   "slug": "home",
+   "title": "Home",
+   "blocks": [
+    {
+     "id": "b1",
+     "t": "hero",
+     "eyebrow": "the official Pegasus store",
+     "title": "PEGASUS",
+     "sub": "Drum kits, loops and presets , all from Pegasus's Producers.",
+     "img": "",
+     "buttons": [
+      {
+       "label": "Shop kits",
+       "link": "#shop",
+       "style": "primary"
+      },
+      {
+       "label": "Free Kits",
+       "link": "kit:pegasus-free-kit",
+       "style": "ghost"
+      }
+     ]
+    },
+    {
+     "id": "b3",
+     "t": "kits",
+     "title": "New drops",
+     "sub": "Fresh kits, all royalty-free.",
+     "cat": "",
+     "featured": true,
+     "limit": 8,
+     "more": "View all kits",
+     "moreLink": "#shop"
+    },
+    {
+     "id": "b4",
+     "t": "split",
+     "title": "Made to sound finished",
+     "body": "All sound designed from scratch and processed heavily by our producers.",
+     "img": "",
+     "flip": false,
+     "buttons": [
+      {
+       "label": "Browse kits",
+       "link": "#shop",
+       "style": "ghost"
+      }
+     ]
+    },
+    {
+     "id": "b5",
+     "t": "kits",
+     "title": "Free Kits",
+     "sub": "Start here.",
+     "cat": "Free Kits",
+     "featured": false,
+     "limit": 4,
+     "more": "",
+     "moreLink": ""
+    },
+    {
+     "id": "b6",
+     "t": "newsletter",
+     "title": "Stay in the loop",
+     "sub": "New kits and sales, straight to your inbox.",
+     "action": "",
+     "button": "Join"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "slug": "freebies",
+   "title": "Freebies",
+   "blocks": [
+    {
+     "id": "b7",
+     "t": "text",
+     "title": "Free kits",
+     "body": "Grab these free. If you use them, tag us so we can hear it.",
+     "align": "left"
+    },
+    {
+     "id": "b8",
+     "t": "kits",
+     "title": "",
+     "sub": "",
+     "cat": "Free Kits",
+     "featured": false,
+     "limit": 24,
+     "more": "",
+     "moreLink": ""
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "slug": "faq",
+   "title": "FAQ",
+   "blocks": [
+    {
+     "id": "b9",
+     "t": "faq",
+     "title": "Questions",
+     "items": [
+      {
+       "q": "How do I get my files?",
+       "a": "After checkout you get a download link by email straight away."
+      },
+      {
+       "q": "Are the sounds royalty-free?",
+       "a": "Yes. Use them in any release, including monetised ones. You can’t resell or share the files themselves."
+      },
+      {
+       "q": "Which DAWs work?",
+       "a": "All sounds are WAV files, so they work in FL Studio, Ableton, Logic and any other DAW."
+      },
+      {
+       "q": "Can I get a refund?",
+       "a": "Because these are digital downloads, refunds are only given if a file is broken. Message us and we will fix it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "slug": "refund-policy",
+   "title": "Refund policy",
+   "blocks": [
+    {
+     "id": "b10",
+     "t": "text",
+     "title": "Refund policy",
+     "body": "Draft text — replace this with your real policy in the admin panel.\n\nDigital products can’t be returned once downloaded. If a file is broken or missing, contact us and we’ll send a fixed copy.",
+     "align": "left"
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "about": "The official PEGASUS kit store.",
+  "cols": [
+   {
+    "title": "Shop",
+    "links": [
+     {
+      "label": "All kits",
+      "link": "#shop"
+     },
+     {
+      "label": "Freebies",
+      "link": "#page-freebies"
+     }
+    ]
+   },
+   {
+    "title": "Help",
+    "links": [
+     {
+      "label": "FAQ",
+      "link": "#page-faq"
+     },
+     {
+      "label": "Refund policy",
+      "link": "#page-refund-policy"
+     }
+    ]
+   }
+  ],
+  "socials": [],
+  "pay": [
+   "PayPal",
+   "Apple Pay"
+  ],
+  "copy": "© 2026 PEGASUS. All rights reserved."
+ },
+ "users": [
+  {
+   "id": "jsp6j5zj",
+   "name": "SUL0557",
+   "role": "owner",
+   "salt": "ytpv8g8yevo5t2pv",
+   "hash": "6b581ebf9da3f397a4a119339436ac09adc18a479e43b0ebe6c0385cb22eb563"
+  }
+ ],
+ "gh": {
+  "owner": "yprodd13-dot",
+  "repo": "PEGASUS-SITE",
+  "branch": "main",
+  "path": "content.json"
+ }
+}
