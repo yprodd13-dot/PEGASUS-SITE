@@ -81,7 +81,7 @@
       },
       {
        "label": "Free Kits",
-       "link": "kit:pegasus-free-kit",
+       "link": "page:freebies",
        "style": "ghost"
       }
      ]
