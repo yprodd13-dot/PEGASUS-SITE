@@ -247,6 +247,20 @@
    "role": "owner",
    "salt": "ytpv8g8yevo5t2pv",
    "hash": "6b581ebf9da3f397a4a119339436ac09adc18a479e43b0ebe6c0385cb22eb563"
+  },
+  {
+   "id": "nepvmf8m",
+   "name": "K0L",
+   "role": "editor",
+   "salt": "n0kn7i4byod5p70d",
+   "hash": "47a6bce37a9ae940c52f6409b455c314caf4313d4591f9ab633e390721b82e72"
+  },
+  {
+   "id": "bdvjckaj",
+   "name": "hayden",
+   "role": "editor",
+   "salt": "ysup2t781lhv11i5",
+   "hash": "91eb84e9c42cf438845f1497724004d2f5550a54524ab8f9cf0cbb643ee1e982"
   }
  ],
  "gh": {
