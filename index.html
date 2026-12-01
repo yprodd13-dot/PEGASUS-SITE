@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PEGASUS · Kits</title>
 <meta name="description" content="PEGASUS — drum kits, loops and presets.">
+<link rel="icon" type="image/png" id="fav" href="favicon.png">
+<link rel="apple-touch-icon" id="favA" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link id="f1" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&display=swap">
 <link id="f2" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
@@ -349,7 +351,7 @@ const src=s=>{if(!s)return'';const m=String(s).match(/^gen:(\d+):?(.*)$/);return
 
 /* ---------- default content (sample — replace in admin) ---------- */
 const DEF={v:1,
- site:{name:'PEGASUS',logo:'',tagline:'Drum kits, loops and presets for producers who want their beats to sound expensive.',mode:'ice',colors:{pink:'#ff3fa6',blue:'#2f6bff',bg:'',ink:''},
+ site:{name:'PEGASUS',logo:'',favicon:'',tabTitle:'',tagline:'Drum kits, loops and presets for producers who want their beats to sound expensive.',mode:'ice',colors:{pink:'#ff3fa6',blue:'#2f6bff',bg:'',ink:''},
   fonts:{display:'Unbounded',body:'Manrope',accent:'Instrument Serif'},radius:22,cursor:true,trail:true,motion:'full',grain:true,intro:true,currency:'$',
   announce:{on:true,text:'50% off every paid kit this week · discount already applied',link:'#shop',speed:26},
   cta:{label:'Shop kits',link:'#shop'},seo:'PEGASUS — drum kits, loops and presets.'},
@@ -423,7 +425,9 @@ function applyTheme(){const s=S.site,r=document.documentElement,st=r.style;
  st.setProperty('--r',(+s.radius||0)+'px');
  [['f1','display','--fd'],['f2','body','--fb'],['f3','accent','--fa']].forEach(([id,k,v])=>{const f=s.fonts[k];const spec=FONTS[k][f];if(spec===undefined)return;
   const u='https://fonts.googleapis.com/css2?family='+encodeURIComponent(f).replace(/%20/g,'+')+(spec?':'+spec:'')+'&display=swap';const l=$('#'+id);if(l.getAttribute('href')!==u)l.setAttribute('href',u);st.setProperty(v,`'${f}',`+(k==='accent'?'Georgia,serif':'system-ui,sans-serif'))});
- document.title=(s.name||'PEGASUS')+' · Kits';const md_=$('meta[name=description]');if(md_)md_.content=s.seo||'';}
+ document.title=s.tabTitle||((s.name||'PEGASUS')+' · Kits');
+ const fv=s.favicon?src(s.favicon):'favicon.png';
+ [$('#fav'),$('#favA')].forEach(l=>{if(l&&l.getAttribute('href')!==fv)l.setAttribute('href',fv)});const md_=$('meta[name=description]');if(md_)md_.content=s.seo||'';}
 
 /* ---------- site render ---------- */
 const curH=()=>{try{return decodeURIComponent(location.hash.slice(1))}catch(e){return location.hash.slice(1)}};
@@ -623,13 +627,13 @@ function fLink(lab,o,k,hint){const i=h('input',{class:'inp',value:o[k]||'',place
  const s=h('select',{class:'inp','aria-label':'Pick a page or kit',onchange:e=>{if(!e.target.value)return;i.value=e.target.value;change(()=>o[k]=e.target.value,{now:1});e.target.value=''}},linkOpts().map(([v,l])=>h('option',{value:v},l)));
  return row(lab,h('div',{class:'lnkf'},i,s),hint||'Paste any link (Payhip, Gumroad, Instagram, YouTube…) or pick a page/kit.',1)}
 function pickFile(accept){return new Promise(res=>{const f=$('#fpick');f.value='';f.accept=accept;f.onchange=()=>res(f.files[0]||null);f.click()})}
-async function imgToData(file,max=1600){if(/gif|svg/.test(file.type))return readData(file);const url=URL.createObjectURL(file);
+async function imgToData(file,max=1600,png=false){if(/gif|svg/.test(file.type))return readData(file);const url=URL.createObjectURL(file);
  try{const im=await new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src=url});const sc=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));const c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*sc);c.height=Math.round(im.naturalHeight*sc);c.getContext('2d').drawImage(im,0,0,c.width,c.height);
-  let d=c.toDataURL('image/webp',.86);if(!d.startsWith('data:image/webp'))d=c.toDataURL(file.type==='image/png'?'image/png':'image/jpeg',.88);return d}finally{URL.revokeObjectURL(url)}}
+  let d=png?c.toDataURL('image/png'):c.toDataURL('image/webp',.86);if(!d.startsWith('data:image/webp'))d=c.toDataURL(file.type==='image/png'?'image/png':'image/jpeg',.88);return d}finally{URL.revokeObjectURL(url)}}
 const readData=f=>new Promise((r,j)=>{const x=new FileReader();x.onload=()=>r(x.result);x.onerror=j;x.readAsDataURL(f)});
 function fImg(lab,o,k,o2={}){const th=h('div',{class:'th'});const set=()=>{th.style.backgroundImage=o[k]?`url("${src(o[k]).replace(/"/g,'%22')}")`:'none'};set();
  const u=h('input',{class:'inp',value:/^(data|gen):/.test(o[k]||'')?'':o[k]||'',placeholder:/^data:/.test(o[k]||'')?'Uploaded image':/^gen:/.test(o[k]||'')?'Sample art':'Image link (optional)',oninput:e=>{change(()=>o[k]=e.target.value,{key:e.target});set()}});
- const up=h('button',{class:'sb pri',type:'button',onclick:async()=>{const f=await pickFile('image/*');if(!f)return;if(f.size>15e6){toast('That image is over 15 MB');return}try{const d=await imgToData(f,o2.max||1600);change(()=>o[k]=d,{now:1,force:1});u.value='';u.placeholder='Uploaded image';set();toast('Image added')}catch(e){toast('Could not read that image')}}},'Upload');
+ const up=h('button',{class:'sb pri',type:'button',onclick:async()=>{const f=await pickFile('image/*');if(!f)return;if(f.size>15e6){toast('That image is over 15 MB');return}try{const d=await imgToData(f,o2.max||1600,o2.png);change(()=>o[k]=d,{now:1,force:1});u.value='';u.placeholder='Uploaded image';set();toast('Image added')}catch(e){toast('Could not read that image')}}},'Upload');
  const rm=h('button',{class:'sb red',type:'button',onclick:()=>{change(()=>o[k]='',{now:1,force:1});u.value='';u.placeholder='Image link (optional)';set()}},'Remove');
  return row(lab,h('div',{class:'imgf'},th,h('div',{class:'c'},h('div',{class:'bt'},up,rm),u)),o2.hint,1)}
 function fAudio(lab,o,k){const u=h('input',{class:'inp',value:/^data:/.test(o[k]||'')?'':o[k]||'',placeholder:/^data:/.test(o[k]||'')?'Uploaded audio':'MP3 link (optional)',oninput:e=>change(()=>o[k]=e.target.value,{key:e.target})});
@@ -692,6 +696,7 @@ const T={
    h('h4',{},'Blocks (top to bottom)'),listEd(P.blocks,{label:b=>(SCH[b.t]?SCH[b.t].n:b.t)+(b.title?' — '+b.title:''),open:openId,make:1,onOpen:b=>openId=b.id,body:blockBody}),
    h('h4',{},'Add a block'),h('div',{class:'addm'},Object.entries(SCH).map(([t,s])=>h('button',{class:'sb full',type:'button',onclick:()=>{const b={id:uid(),t,...clone(s.d)};change(()=>P.blocks.push(b),{force:1,now:1});openId=b.id;renderTab();setTimeout(()=>{const el=$('#admb .it:last-of-type');el&&el.scrollIntoView({behavior:'smooth',block:'center'})},60)}},'+ '+s.n))))},
  theme(B){const s=S.site;B.append(h('h4',{},'Logo'),fImg('Logo image (leave empty to use the text logo)',s,'logo',{max:600}),
+  h('h4',{},'Browser tab'),fImg('Tab icon (square image, e.g. 512×512 PNG — empty = favicon.png in your repo)',s,'favicon',{max:256,png:true,hint:'Shows in the browser tab, bookmarks and on phone home screens.'}),fText('Tab title (empty = “'+(s.name||'PEGASUS')+' · Kits”)',s,'tabTitle',{max:80}),
   h('h4',{},'Colours'),fSel('Theme',s,'mode',[['ice','Ice (light)'],['midnight','Midnight (dark)']]),fColor('Pink accent',s.colors,'pink','#ff3fa6'),fColor('Blue accent',s.colors,'blue','#2f6bff'),fColor('Background (empty = theme default)',s.colors,'bg','#eef4ff'),fColor('Text colour (empty = theme default)',s.colors,'ink','#0b1533'),
   h('button',{class:'sb',type:'button',onclick:()=>change(()=>s.colors={pink:'#ff3fa6',blue:'#2f6bff',bg:'',ink:''},{force:1,re:1,now:1})},'Reset colours'),
   h('h4',{},'Fonts'),fSel('Headings',s.fonts,'display',Object.keys(FONTS.display)),fSel('Body text',s.fonts,'body',Object.keys(FONTS.body)),fSel('Italic accent',s.fonts,'accent',Object.keys(FONTS.accent)),
