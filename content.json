@@ -3,6 +3,8 @@
  "site": {
   "name": "PEGASUS",
   "logo": "",
+  "favicon": "",
+  "tabTitle": "",
   "tagline": "Drum kits, loops and presets for producers who want their beats to sound expensive.",
   "mode": "ice",
   "colors": {
@@ -59,7 +61,134 @@
    "link": "#page-faq"
   }
  ],
- "kits": [],
+ "kits": [
+  {
+   "id": "9rx3ofbn",
+   "slug": "kits",
+   "name": "MAGOLOR'S FAVORITE PLUGIN 1K KIT @prodabsent",
+   "price": 5,
+   "compare": 0,
+   "sounds": "",
+   "badge": "",
+   "cat": "Presets",
+   "cover": "assets/uploads/1830680cb2b263f8443c.webp",
+   "desc": "entirely from scratch or extremely-heavily edited sounds by me as a gift for 1k 🫶🫶\n\n\n\nthis kit was also used by vax during corbwtf’s stream 🙂‍↕️🙂‍↕️\n\n\n\nserum 2 bank includes 🏦:\n\n\n\n7 arps\n\n\n\n14 basses\n\n\n\n9 chords\n\n\n\n13 leads\n\n\n\n17 plucks\n\n\n\n2 pulsating\n\n\n\n2 vocals\n\n\n\n*requires version 2.1.5, for users with older versions one shots are included\n\n\n\nvocoscrub patcher includes 🧼:\n\n\n\nabsent's custom newtone scrubbing processing chain patcher with vocodex\n\n\n\n*requires khs comb filter, spectral gate, valhalla room, allpassphase (or disperser), ott, fresh air, khs haas and pro q 4\n\n\n\neverything included is royalty free, no credit needed. if you get a major placement using this bank, please contact me on discord (absentent) or insta (@prodabsent)",
+   "buy": "https://payhip.com/b/wrGST",
+   "buyLabel": "Buy now",
+   "preview": "",
+   "embed": "",
+   "buttons": [
+    {
+     "label": "Free version",
+     "link": "https://payhip.com/b/wrGST",
+     "style": "ghost"
+    }
+   ],
+   "featured": false,
+   "hidden": false
+  },
+  {
+   "id": "e65jlm0y",
+   "slug": "vortys-blue-horizon-serum-pack-oneshots",
+   "name": "vorty’s BLUE HORIZON SERUM PACK + ONESHOTS",
+   "price": 10,
+   "compare": 0,
+   "sounds": "",
+   "badge": "",
+   "cat": "Presets",
+   "cover": "assets/uploads/d7cd1d0a964b75191871.webp",
+   "desc": "37 PRESETS + 37 ONESHOTS engineered for UNDERGROUND BEATS*\n\n\n\nPREVEWS ON MY IG: https://www.instagram.com/vorty.wav/\n\n\n\nINSIDE THE PACK:\n\n8 leads\n\n7 plucks\n\n5 basses\n\n4 synths\n\n4 stabs\n\n3 arps\n\n3 pads\n\n3 fxs",
+   "buy": "https://payhip.com/b/rDOeC",
+   "buyLabel": "Buy now",
+   "preview": "",
+   "embed": "",
+   "buttons": [],
+   "featured": false,
+   "hidden": false
+  },
+  {
+   "id": "3r2ampge",
+   "slug": "firework-stash-kit-sul0557-vortywav",
+   "name": "FIREWORK STASH KIT @SUL0557 @VORTY.WAV",
+   "price": 15,
+   "compare": 0,
+   "sounds": "",
+   "badge": "",
+   "cat": "Drum kits",
+   "cover": "assets/uploads/dd7ca4d987886f19c561.webp",
+   "desc": "FIREWORK STASH KIT\n\n\nTHIS KIT WAS MADE BY @SUL @VORTY.WAV\n\n\nKIT CONTAINS:\n\n808 - 16\n\nCLAPS - 23\n\nFX - 24\n\nHIHATS - 27\n\nKICKS - 9\n\nOPEN HAT - 11\n\nPERCS - 25\n\nSNARE - 24\n\nVOX - 16",
+   "buy": "https://payhip.com/b/RvrSF",
+   "buyLabel": "Buy now",
+   "preview": "",
+   "embed": "",
+   "buttons": [],
+   "featured": false,
+   "hidden": false
+  },
+  {
+   "id": "68cdm25m",
+   "slug": "sul-1k-multikit",
+   "name": "@SUL 1K MULTIKIT",
+   "price": 5,
+   "compare": 15,
+   "sounds": "",
+   "badge": "",
+   "cat": "Drum kits",
+   "cover": "assets/uploads/a31d6f515da639e35138.webp",
+   "desc": "KIT CONTAINS:\n\n\nDRUMS\n\n808 – 79\n\nChants – 4\n\nClaps – 54\n\nFx – 65\n\nHH – 98\n\nOH – 39\n\nKICKS – 59\n\nPERC – 70\n\nSNARE – 85\n\nVOX – 48\n\n1SHOTS – 263\n\n19 LOOPS + COMMUNITY LOOPS\n\nMIDI – 36\n\nSHAPERBOX PRESETS – 19\n\nMASTER PRESETS – 3\n\nAUTOCHROMA PRESETS – 31\n\nFLP – 7",
+   "buy": "https://payhip.com/b/Kcamw",
+   "buyLabel": "Buy now",
+   "preview": "",
+   "embed": "",
+   "buttons": [
+    {
+     "label": "Free demo",
+     "link": "https://payhip.com/b/NEXGi",
+     "style": "ghost"
+    }
+   ],
+   "featured": false,
+   "hidden": false
+  },
+  {
+   "id": "sowtnid4",
+   "slug": "comic-universal-multikit-v2-sul0557",
+   "name": "COMIC UNIVERSAL MULTIKIT V2 @SUL0557",
+   "price": 10,
+   "compare": 20,
+   "sounds": "650+ sounds",
+   "badge": "",
+   "cat": "Drum kits",
+   "cover": "assets/uploads/35373c3b6e9285537ecd.webp",
+   "desc": "This kit was made by @SUL\n\n\nMULTIKIT contains\n\n----------------------\n\n\nDRUMS:\n\n808s - 118\n\nClaps - 73\n\nFX - 80\n\nHihats - 65\n\nOpenhats - 16\n\nKicks - 22\n\nPercs - 72\n\nSnares - 114\n\nVox - 50\n\n-----------------------\n\nflps - 9\n\noneshots - 56\n\nloops - 66\n\nmidi - 7\n\ndefault fl studio plugins presets - 2\n\nmaster presets - 2\n\nserum 2 bank (bonus) + stylaphone lead - 41\n\nshaperbox presets - 6\n\nzenology presets - 2",
+   "buy": "https://payhip.com/b/5Seo7",
+   "buyLabel": "Buy now",
+   "preview": "",
+   "embed": "",
+   "buttons": [],
+   "featured": false,
+   "hidden": false
+  },
+  {
+   "id": "t94ig0vi",
+   "slug": "freebies",
+   "name": "@SUL 1K MULTIKIT DEMO",
+   "price": 0,
+   "compare": 0,
+   "sounds": "",
+   "badge": "",
+   "cat": "Free Kits",
+   "cover": "assets/uploads/58bb50a94e92ab3aee06.webp",
+   "desc": "THIS IS THE DEMO FOR THE 1K MULTIKIT By @Sul (INCLUDES 20% OF THE TOTAL AMOUNT OF STUFF.)",
+   "buy": "https://payhip.com/b/NEXGi",
+   "buyLabel": "Download",
+   "preview": "",
+   "embed": "",
+   "buttons": [],
+   "featured": false,
+   "hidden": false
+  }
+ ],
  "pages": [
   {
    "id": "p1",
